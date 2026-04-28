@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **HTML CSS RUST GO**
 
-- 📫 How to reach me **relifecku@gmail.com**
+- 📫 How to reach me **relifecku2008@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
